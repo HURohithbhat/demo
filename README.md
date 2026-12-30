@@ -1,2 +1,2 @@
 # demo
-This is the demo for git &amp; github.
+This is the demo for git &amp; github
